@@ -1,0 +1,4 @@
+# Large prop (lane V-P). Desktop retains the 4K colour and normal paint; Android keeps 2K colour, 1K normals.
+images:
+  basecolor: {max_size: {desktop: 4096, android: 2048}}
+  normal: {max_size: {desktop: 4096, android: 1024}}

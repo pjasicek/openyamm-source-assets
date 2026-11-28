@@ -1,0 +1,4 @@
+# Large architectural surface. Desktop retains the locked 4K colour and tangent-space relief.
+images:
+  basecolor: {max_size: {desktop: 4096, android: 2048}}
+  normal: {max_size: {desktop: 4096, android: 1024}}
