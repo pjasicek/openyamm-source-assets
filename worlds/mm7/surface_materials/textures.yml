@@ -2,3 +2,5 @@
 # depth and painted_shading are review overrides, tools/surface_materials.py).
 7solid01:
   wrap: uv
+hkm3elw:
+  wrap: ''

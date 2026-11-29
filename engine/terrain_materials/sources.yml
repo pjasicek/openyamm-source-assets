@@ -282,3 +282,16 @@ materials:
       roughness: download/Leather008_2K-PNG_Roughness.png
     origin: https://ambientcg.com/view?id=Leather008
     physical_size_m: 1.0
+  # Frozen lake ice (D-6.3, Xeen's X5 frozen mere: walkable land painted ice; the planes may reuse it). Green in the
+  # scan; worlds tint it blue-grey. Smooth: little wet sheen to add, a strong highlight.
+  ice:
+    license: CC0 1.0
+    origin: https://ambientcg.com/view?id=Ice003
+    physical_size_m: 2.0
+    specular: 0.8
+    wet_sheen: 0.2
+    maps:
+      color: download/Ice003_2K-PNG_Color.png
+      normal_gl: download/Ice003_2K-PNG_NormalGL.png
+      height: download/Ice003_2K-PNG_Displacement.png
+      roughness: download/Ice003_2K-PNG_Roughness.png
