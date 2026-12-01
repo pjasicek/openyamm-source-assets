@@ -1,0 +1,4 @@
+# Lane P (2026-11-22, the user's approval of 1K decoration textures where it does not matter): colour stays 2048 (a
+# statue-sized model drops under 128 texels per metre at 1024); the relief map cooks at half, as the engine's
+# decorations do.
+normal_scale: 0.5
