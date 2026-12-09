@@ -9,7 +9,7 @@
     "night_sky": {
       "source": "level_generation/lighting/sky_art/codex/night_sky_src.png",
       "source_sha256": "180292140a9260248e9ec883338e0fa6b2ff3459dfe6a4a817a2296a66368352",
-      "sha256": "080b47a740e68b6ac2b653da3bda85b4485e2af8abeba22d0afb71d0867cfb84"
+      "sha256": "ca9de8bf59190d8d6420ecedc600db1f5e5c6a428b79500ce461892aa91a8154"
     },
     "moon": {
       "source": "level_generation/lighting/sky_art/codex/moon_src.png",
