@@ -2,3 +2,7 @@
 # shows its palm's inside through the thumb's web in a fist. The back face pass tests the bind pose only, so it is
 # skipped here.
 back_faces: keep
+# The troll and minotaur normals already start at the 2K cap. Keep their detail on Android too.
+images:
+  troll_normal_d: {max_size: 2048}
+  minotaur_normal_d: {max_size: 2048}
