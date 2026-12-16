@@ -1,0 +1,6 @@
+# The thin web exposes both faces while banking. Preserve the authored double-sided materials.
+back_faces: keep
+# Rise of Baa, engine-installed: the normal maps cook as the worlds/*/models creatures' do (full size on
+# desktop, weak relief lifted; tools/cook/model_textures.yml), rob_POLISH 2026-12-11.
+normal_scale: {desktop: 1, android: 0.5}
+normal_relief: {target: 0.25, max: 3}
