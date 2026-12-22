@@ -108,7 +108,6 @@ materials:
     license: CC0 1.0
     origin: https://ambientcg.com/view?id=Snow008A
     physical_size_m: 2.0
-    specular: 0.15
     maps:
       color: download/Snow008A_2K-PNG_Color.png
       normal_gl: download/Snow008A_2K-PNG_NormalGL.png
@@ -120,7 +119,6 @@ materials:
     license: CC0 1.0
     origin: https://ambientcg.com/view?id=Moss004
     physical_size_m: 2.0
-    specular: 0.6
     pools:
       coverage: 0.48
       scale: 0.02
